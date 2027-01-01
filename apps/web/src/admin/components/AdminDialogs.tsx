@@ -335,7 +335,7 @@ export function useAdminDialogs() {
                           {(field.options ?? []).find((option) => option.value === value)?.label}
                         </SelectValue>
                       </SelectTrigger>
-                      <SelectContent className="z-[2700]">
+                      <SelectContent className="z-[3000]">
                         {(field.options ?? []).map((option) => (
                           <SelectItem
                             key={option.value || "__PD_EMPTY_VALUE__"}
