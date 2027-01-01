@@ -3637,7 +3637,7 @@ input[type="reset"]:not(:disabled) {
 .admin-dialog-layer {
   position: fixed;
   inset: 0;
-  z-index: 2600;
+  z-index: 2950;
   padding: 24px;
   background: rgba(15, 23, 42, 0.42);
   backdrop-filter: blur(2px);
